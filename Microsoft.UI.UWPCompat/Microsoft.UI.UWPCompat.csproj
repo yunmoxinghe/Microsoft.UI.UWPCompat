@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows10.0.26100.0</TargetFramework>
+    <TargetPlatformMinVersion>10.0.17763.0</TargetPlatformMinVersion>
+    <Nullable>enable</Nullable>
+    <UseUwp>true</UseUwp>
+    <DefaultLanguage>zh-CN</DefaultLanguage>
+    <IsAotCompatible>true</IsAotCompatible>
+    <DisableRuntimeMarshalling>true</DisableRuntimeMarshalling>
+    
+    <!-- 包信息 -->
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <PackageId>Microsoft.UI.UWPCompat</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Microsoft.UI.UWPCompat Contributors</Authors>
+    <Company>Microsoft.UI.UWPCompat</Company>
+    <Product>Microsoft.UI.UWPCompat</Product>
+    <Description>在 UWP 中提供 WinUI 3 API 兼容层，使开发者能够使用 WinUI 语法同时开发 UWP 和 WinUI 3 应用</Description>
+    <PackageProjectUrl>https://github.com/yourusername/Microsoft.UI.UWPCompat</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/yourusername/Microsoft.UI.UWPCompat</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>WinUI;UWP;Compatibility;Windows</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+</Project>
